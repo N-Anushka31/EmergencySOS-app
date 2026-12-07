@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#17202B" android:gravity="center" android:orientation="vertical" android:padding="28dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="INCOMING CALL SIMULATION" android:textColor="#B9C7D5" android:textSize="12sp" android:letterSpacing="0.12" />
+    <TextView android:id="@+id/tvCaller" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="42dp" android:text="Home" android:textColor="#FFFFFF" android:textSize="34sp" android:textStyle="bold" />
+    <TextView android:id="@+id/tvCallState" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:text="SIMULATED INCOMING CALL" android:textColor="#B9C7D5" android:textSize="14sp" />
+    <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="horizontal">
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnDecline"
+            android:layout_width="0dp" android:layout_height="64dp" android:layout_marginEnd="20dp" android:layout_weight="1"
+            android:backgroundTint="#C62828" android:text="Decline" android:textColor="#FFFFFF" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnAccept"
+            android:layout_width="0dp" android:layout_height="64dp" android:layout_marginStart="20dp" android:layout_weight="1"
+            android:backgroundTint="#2E7D32" android:text="Accept" android:textColor="#FFFFFF" />
+    </LinearLayout>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24dp"
+        android:text="This is a simulated call, not a real phone call." android:textColor="#B9C7D5" android:textSize="12sp" />
+</LinearLayout>

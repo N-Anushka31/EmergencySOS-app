@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.EmergencySOS" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/sos_red</item>
+        <item name="colorPrimaryVariant">@color/sos_red_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/sos_red</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/sos_red_dark</item>
+        <item name="android:windowBackground">@color/bg</item>
+    </style>
+</resources>
